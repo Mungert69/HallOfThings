@@ -1,9 +1,8 @@
 # Source/reference notice
 
 The original ZX Spectrum game *Halls of the Things* and its source code are
-© Simon Brattel, Martin Horsley, and Neil Mottershead. The maze generator in
-this C reimplementation translates topology routines from the original Spectrum
-assembly.
+© Simon Brattel, Martin Horsley, and Neil Mottershead. The C maze generator is based
+on the original ZX Spectrum room-maze algorithm.
 [Original source (halls.asm)](https://www.desdes.com/products/oldfiles/halls.asm) ·
 [Design Design archive](https://www.desdes.com/products/oldfiles/)
 

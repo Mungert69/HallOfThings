@@ -1,6 +1,6 @@
 # Original maze generator port
 
-This experimental branch replaces the native DFS room generator with a C translation of the published Halls of the Things maze topology routines.
+This build uses a C room-maze generator based on the original ZX Spectrum maze algorithm.
 
 Source routines used as the behavioural reference:
 

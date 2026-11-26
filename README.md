@@ -76,8 +76,8 @@ Release builds optimize the executable for size. Configure with
 ## Original game and source references
 
 The original ZX Spectrum game and source are © Simon Brattel, Martin Horsley,
-and Neil Mottershead. The maze generator in this port is a C translation of the
-topology routines from the original Spectrum assembly.
+and Neil Mottershead. The C maze generator is based on the original
+ZX Spectrum room-maze algorithm.
 [Original source (halls.asm)](https://www.desdes.com/products/oldfiles/halls.asm) ·
 [Design Design archive](https://www.desdes.com/products/oldfiles/) ·
 [Maze port notes](reference/original/ORIGINAL_MAZE_PORT.md) ·
